@@ -5,6 +5,12 @@ import { Briefcase } from "lucide-react";
 
 const EXPERIENCES = [
   {
+    role: "Software Developer Intern",
+    company: "Potens IT Services",
+    duration: "June 2025 - Dec 2025",
+    description: "Assisted in software development, debugging and implementing minor feature enhancements across assigned modules. Worked with the development team on requirements, testing and resolving technical issues.",
+  },
+  {
     role: "AI & Distributed Systems Builder",
     company: "MKSSS Cummins CoE (Systems Development)",
     duration: "2024 - Present",

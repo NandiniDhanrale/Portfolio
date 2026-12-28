@@ -12,22 +12,40 @@ const Github = (props: React.SVGProps<SVGSVGElement>) => (
 
 const PROJECTS = [
   {
-    title: "SpecVLM",
-    description: "Speculative decoding pipeline for Vision-Language Models. Accelerates multimodal inference by 1.8x using a draft-verify architecture with paged KV caching.",
-    tags: ["PyTorch", "CUDA", "vLLM", "SGLang", "Python"],
-    github: "#",
+    title: "WorkLedger",
+    description: "Workforce and timesheet system in Spring Boot 3 and PostgreSQL: role-based dashboards, a strict timesheet approval state machine with pessimistic locking so two managers cannot approve the same week twice, and audit rows written in the same transaction as every sensitive action.",
+    tags: ["Java 21", "Spring Boot 3", "PostgreSQL", "JPA", "JUnit 5"],
+    github: "https://github.com/NandiniDhanrale/WorkLedger-",
   },
   {
-    title: "PraxisAI",
-    description: "Multi-tenant enterprise RAG platform with document ingestion, recursive chunking, pgvector similarity search, and secure Row-Level Security.",
-    tags: ["Next.js", "Supabase", "pgvector", "OpenAI", "Drizzle ORM"],
-    github: "#",
+    title: "RepoSage",
+    description: "Agentic maintenance tool for Python repositories: tree-sitter indexing into pgvector, hybrid vector and full-text retrieval fused with reciprocal rank fusion, issue triage, and regression-test and patch generation validated in an offline Docker sandbox. Every GitHub write sits behind a human approval gate.",
+    tags: ["Python", "FastAPI", "Celery", "LangGraph", "pgvector", "Docker"],
+    github: "https://github.com/NandiniDhanrale/RepoSage",
   },
   {
     title: "NexFlow",
-    description: "Event-driven workflow automation engine. Processes webhook payloads via BullMQ workers and Redis, with automatic retries and PostgreSQL persistence.",
-    tags: ["Node.js", "BullMQ", "Redis", "Docker", "PostgreSQL"],
-    github: "#",
+    description: "Workflow automation platform with a drag-and-drop builder: BullMQ and Redis job queue, webhook and scheduled triggers, JWT auth with refresh-token rotation, real-time execution logs over Socket.IO, and durable execution checkpoints that survive a worker crash. Experimental, not production-ready.",
+    tags: ["TypeScript", "React", "Node.js", "BullMQ", "Redis", "PostgreSQL"],
+    github: "https://github.com/NandiniDhanrale/NexFlow",
+  },
+  {
+    title: "EVision Fleet Console",
+    description: "Full-stack console for electric vehicle fleets: Spring Boot REST APIs for vehicles, chargers, drivers and trips, an IoT telemetry ingestion endpoint, JUnit 5 and MockMvc coverage, and a React dashboard with fleet health, low-battery alerts and the day's trip schedule.",
+    tags: ["Java 21", "Spring Boot 3.5", "React 19", "PostgreSQL", "MapStruct"],
+    github: "https://github.com/NandiniDhanrale/EVision-Fleet-Console",
+  },
+  {
+    title: "PraxisAI",
+    description: "RAG platform with plugin-scoped knowledge bases: text and PDF ingestion, an OpenAI-compatible embedding pipeline with a deterministic offline fallback, pgvector semantic retrieval, and a versioned REST endpoint with a generated SDK.",
+    tags: ["Next.js", "TypeScript", "pgvector", "OpenAI", "Drizzle ORM"],
+    github: "https://github.com/NandiniDhanrale/PraxisAI",
+  },
+  {
+    title: "SpecVLM",
+    description: "Draft-then-verify speculative decoding engine for vision-language models: a small draft model proposes tokens that a larger target model verifies in a single pass, with a paged KV cache, FastAPI serving and a Next.js playground.",
+    tags: ["Python", "PyTorch", "FastAPI", "Next.js"],
+    github: "https://github.com/NandiniDhanrale/SpecVLM",
   },
 ];
 
