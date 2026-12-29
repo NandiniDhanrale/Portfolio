@@ -14,7 +14,7 @@ const EXPERIENCES = [
     role: "AI & Distributed Systems Builder",
     company: "MKSSS Cummins CoE (Systems Development)",
     duration: "2024 - Present",
-    description: "Built SpecVLM speculative decoding pipeline for Vision-Language Models, achieving 1.8x latency reduction. Created PraxisAI RAG platform with pgvector and Supabase. Optimized KV Cache memory with paged attention.",
+    description: "Built a draft-then-verify speculative decoding pipeline for vision-language models, with prefix caching and a paged KV cache to cut time-to-first-token and memory use. Created PraxisAI RAG platform with pgvector and Supabase.",
   },
   {
     role: "Full Stack & Backend Architect",
