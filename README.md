@@ -14,7 +14,7 @@ Welcome to my personal portfolio! It tells a technical story of engineering grow
 * 🌓 **Dark/Light Mode** - Smooth CSS variable transitions between a slate-black luxury dark mode (default) and a clean, high-contrast light mode.
 * ⚡ **Lightning Fast** - Optimized static generation and Edge-optimized server-rendering parameters under Next.js 15 and Turbopack.
 * 🎯 **SEO Optimized** - Pre-bundled with robots controls, custom JSON-LD schemas, descriptive keywords, and automated [sitemap.xml](https://nandini-portfolio.vercel.app/sitemap.xml) generators for strong search crawler indexation.
-* 🧠 **Speculative VLM Decoders** - Features an interactive visual SVG diagram showing real-time token speculation steps, KV Cache allocations, and verifications yielding a **1.8x speedup**.
+* 🧠 **Speculative VLM Decoders** - Features an interactive visual SVG diagram showing real-time token speculation steps, KV Cache allocations, and verifications, tracing how draft tokens are proposed and checked before acceptance.
 * 📊 **GitHub Heatmap & Stats** - Replicates a 365-day green contribution calendar with glassmorphism mouse tooltips, active streaks metrics, and language telemetry progress bars.
 * 📬 **Contact Ingestion Route** - Active backend POST route connected to the Resend API, with local logging fallbacks for offline developers.
 
