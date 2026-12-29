@@ -8,7 +8,7 @@ const EDUCATION = [
     degree: "B.Tech. Electronics & Telecommunication",
     school: "MKSSS Cummins College of Engineering for Women, Pune",
     duration: "2023 - 2026",
-    grade: "CGPA: 7.0 / 10.0",
+    grade: "CGPA: 6.98 / 10.0",
   },
   {
     degree: "Diploma in Computer Technology",
